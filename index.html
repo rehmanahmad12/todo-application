@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>My Daily Tasks</h1>
+
+    <!-- add task form -->
+    <form>
+      <input type="text" placeholder="Task title">
+      <input type="date">
+      <select>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- filter buttons -->
+    <p>
+      <button>All</button>
+      <button>Active</button>
+      <button>Completed</button>
+    </p>
+
+    <!-- tasks -->
+    <ul>
+      <li>
+        <input type="checkbox">
+        <span class="title">Ready for going office</span>
+        <span class="high">High</span>
+        <span>4 Jan 2027</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+
+      <li>
+        <input type="checkbox" checked>
+        <span class="title completed">Buy groceries</span>
+        <span class="low">Low</span>
+        <span>29 Dec 2026</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+
+      <li>
+        <input type="checkbox">
+        <span class="title">Watch Digiskill Lectures</span>
+        <span class="high">High</span>
+        <span>6 Jan 2027</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+
+      <li>
+        <input type="checkbox">
+        <span class="title">Pay electricity bill</span>
+        <span class="medium">Medium</span>
+        <span>10 Jan 2027</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+
+      <li>
+        <input type="checkbox" checked>
+        <span class="title completed">Pay Gas bill</span>
+        <span class="medium">Medium</span>
+        <span>28 Dec 2026</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+    </ul>
+
+    <!-- about the app -->
+    <p class="about">
+      <b>Note:</b>
+      My Daily Tasks is a simple to-do list page to help you organise your day.
+      It shows a form for a task title, due date and priority, filter buttons,
+      and a list of sample tasks with their priority and due date.
+      Adding, filtering, editing and deleting will work after JavaScript is added.
+    </p>
+  </div>
+</body>
+</html>
