@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background-color: white;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: navy;
+}
+
+/* form */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+input, select, button {
+  padding: 6px;
+}
+
+/* task list */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid gray;
+  padding: 10px 0;
+}
+
+.title {
+  flex: 1;
+}
+
+
+.low {
+  color: green;
+}
+
+.medium {
+  color: orange;
+}
+
+.high {
+  color: red;
+}
+
+/* completed task */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* mobile view */
+@media (max-width: 600px) {
+  form {
+    flex-direction: column;
+  }
+
+  li {
+    flex-wrap: wrap;
+  }
+
+  .title {
+    flex-basis: 80%;
+  }
+}
+
+
+.about {
+  text-align: center;
+  color: #555;
+  font-size: 11px;
+  border-top: 1px solid #ccc;
+  padding-top: 8px;
+  line-height: 1.5;
+}
